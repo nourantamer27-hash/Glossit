@@ -1,6 +1,7 @@
 "use client"
 
 import { createContext, useContext, useState, useCallback, useEffect, type ReactNode } from "react"
+import { products } from "@/lib/products"
 
 export interface CartItem {
   productId: string
@@ -37,7 +38,11 @@ export function CartProvider({ children }: { children: ReactNode }) {
     const savedCart = localStorage.getItem("glossit-cart")
     if (savedCart) {
       try {
-        setItems(JSON.parse(savedCart))
+        const savedItems = JSON.parse(savedCart) as CartItem[]
+        setItems(savedItems.map((item) => {
+          const currentProduct = products.find((product) => product.id === item.productId)
+          return currentProduct ? { ...item, productName: currentProduct.name, price: currentProduct.price } : item
+        }))
       } catch (e) {
         console.error("Failed to load cart from localStorage:", e)
       }
