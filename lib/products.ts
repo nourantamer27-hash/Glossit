@@ -29,7 +29,7 @@ export const products: Product[] = [
       {
         name: "Frostbite",
         color: "#F0E8F5",
-        image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/frostbite-1W7HTxndfIvlKX3mzZohzcmBiqrQ7y.png",
+        image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-Db47bxdgGFBaWaviNFDdOQtvhuR2us.png",
         description: "A crystal-clear gloss with icy white shimmer and cool frosty tones. Luminous, glassy finish with subtle sparkle.",
       },
     ],
