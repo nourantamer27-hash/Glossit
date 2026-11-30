@@ -15,6 +15,10 @@ export function FeaturedProducts() {
           <h2 className="font-serif text-3xl md:text-5xl font-bold text-foreground text-balance">
             Pick Your Glow
           </h2>
+          <div className="mx-auto mt-8 max-w-xl rounded-2xl bg-secondary px-6 py-5">
+            <p className="font-serif text-xl font-semibold text-foreground">Buy 2, get both for 400 EGP</p>
+            <p className="mt-1 text-sm text-muted-foreground">Choose any two shades · Regular price 500 EGP</p>
+          </div>
         </div>
 
         {/* Product grid */}

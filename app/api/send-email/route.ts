@@ -18,6 +18,7 @@ export async function POST(request: NextRequest) {
       zip,
       items,
       subtotal,
+      bundleSavings,
       discount,
       deliveryFee,
       finalTotal,
@@ -99,6 +100,14 @@ export async function POST(request: NextRequest) {
           <span>${subtotal} EGP</span>
         </div>
 
+        ${
+          bundleSavings > 0
+            ? `<div class="summary-row">
+                <span>Buy 2 bundle savings</span>
+                <span>-${bundleSavings.toFixed(0)} EGP</span>
+              </div>`
+            : ""
+        }
         ${
           discount > 0
             ? `<div class="summary-row">

@@ -44,10 +44,7 @@ export function ProductCard({ product }: { product: Product }) {
       </div>
 
       {/* Price */}
-      <div className="flex items-center gap-3">
-        <p className="text-sm text-muted-foreground line-through">{product.originalPrice} EGP</p>
-        <p className="text-lg font-semibold text-foreground">{product.price} EGP</p>
-      </div>
+      <p className="text-lg font-semibold text-foreground">{product.price} EGP</p>
     </Link>
   )
 }

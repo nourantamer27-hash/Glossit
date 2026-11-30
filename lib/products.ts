@@ -15,7 +15,6 @@ export interface Product {
   name: string
   tagline: string
   price: number
-  originalPrice: number
   shades: Shade[]
   benefits: Benefit[]
 }
@@ -25,8 +24,7 @@ export const products: Product[] = [
     id: "frostbite",
     name: "Frostbite",
     tagline: "Clear + icy white shimmer",
-    price: 220,
-    originalPrice: 350,
+    price: 250,
     shades: [
       {
         name: "Frostbite",
@@ -46,13 +44,12 @@ export const products: Product[] = [
     id: "dark-espresso",
     name: "Dark Espresso",
     tagline: "Deep moody brown",
-    price: 220,
-    originalPrice: 350,
+    price: 250,
     shades: [
       {
         name: "Dark Espresso",
         color: "#4A3728",
-        image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dark%20espresso-UA3iE24fXJtSV4qH65W6Ne4YYPgcw4.png",
+        image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/gianna%20bianchi%20_%20gianna%20allister%20_%20the%20maddest%20obsession%20_%20made%20series%20by%20danielle%20lori-0FbD8WKyycbVq0nZCC4png0upIyVO8.jpg",
         description: "A rich espresso brown that's moody and luxe. Perfect for an editorial, sophisticated moment.",
       },
     ],
@@ -67,8 +64,7 @@ export const products: Product[] = [
     id: "honeyed-nude",
     name: "Honeyed Nude",
     tagline: "Warm honey nude",
-    price: 220,
-    originalPrice: 350,
+    price: 250,
     shades: [
       {
         name: "Honeyed Nude",
@@ -88,8 +84,7 @@ export const products: Product[] = [
     id: "red-flag",
     name: "Red Flag",
     tagline: "Deep true red",
-    price: 220,
-    originalPrice: 350,
+    price: 250,
     shades: [
       {
         name: "Red Flag",
@@ -109,8 +104,7 @@ export const products: Product[] = [
     id: "love-blush",
     name: "Love Blush",
     tagline: "Soft blush pink",
-    price: 220,
-    originalPrice: 350,
+    price: 250,
     shades: [
       {
         name: "Love Blush",
@@ -130,8 +124,7 @@ export const products: Product[] = [
     id: "delulu",
     name: "Delulu",
     tagline: "Clear gloss with subtle sparkle",
-    price: 220,
-    originalPrice: 350,
+    price: 250,
     shades: [
       {
         name: "Delulu",

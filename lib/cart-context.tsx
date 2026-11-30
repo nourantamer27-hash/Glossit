@@ -20,6 +20,7 @@ interface CartContextType {
   clearCart: () => void
   totalItems: number
   totalPrice: number
+  bundleSavings: number
   isCartOpen: boolean
   setIsCartOpen: (open: boolean) => void
 }
@@ -92,6 +93,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
 
   const totalItems = items.reduce((sum, item) => sum + item.quantity, 0)
   const totalPrice = items.reduce((sum, item) => sum + item.price * item.quantity, 0)
+  const bundleSavings = Math.floor(totalItems / 2) * 100
 
   return (
     <CartContext.Provider
@@ -103,6 +105,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
         clearCart,
         totalItems,
         totalPrice,
+        bundleSavings,
         isCartOpen,
         setIsCartOpen,
       }}
