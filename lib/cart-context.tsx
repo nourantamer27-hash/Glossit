@@ -1,6 +1,7 @@
 "use client"
 
 import { createContext, useContext, useState, useCallback, useEffect, type ReactNode } from "react"
+import { products } from "@/lib/products"
 
 export interface CartItem {
   productId: string
@@ -20,6 +21,7 @@ interface CartContextType {
   clearCart: () => void
   totalItems: number
   totalPrice: number
+  bundleSavings: number
   isCartOpen: boolean
   setIsCartOpen: (open: boolean) => void
 }
@@ -36,7 +38,11 @@ export function CartProvider({ children }: { children: ReactNode }) {
     const savedCart = localStorage.getItem("glossit-cart")
     if (savedCart) {
       try {
-        setItems(JSON.parse(savedCart))
+        const savedItems = JSON.parse(savedCart) as CartItem[]
+        setItems(savedItems.map((item) => {
+          const currentProduct = products.find((product) => product.id === item.productId)
+          return currentProduct ? { ...item, productName: currentProduct.name, price: currentProduct.price } : item
+        }))
       } catch (e) {
         console.error("Failed to load cart from localStorage:", e)
       }
@@ -92,6 +98,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
 
   const totalItems = items.reduce((sum, item) => sum + item.quantity, 0)
   const totalPrice = items.reduce((sum, item) => sum + item.price * item.quantity, 0)
+  const bundleSavings = Math.floor(totalItems / 2) * 100
 
   return (
     <CartContext.Provider
@@ -103,6 +110,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
         clearCart,
         totalItems,
         totalPrice,
+        bundleSavings,
         isCartOpen,
         setIsCartOpen,
       }}

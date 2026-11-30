@@ -24,12 +24,12 @@ export const products: Product[] = [
     id: "frostbite",
     name: "Frostbite",
     tagline: "Clear + icy white shimmer",
-    price: 220,
+    price: 250,
     shades: [
       {
         name: "Frostbite",
         color: "#F0E8F5",
-        image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-Db47bxdgGFBaWaviNFDdOQtvhuR2us.png",
+        image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/frostbite-1W7HTxndfIvlKX3mzZohzcmBiqrQ7y.png",
         description: "A crystal-clear gloss with icy white shimmer and cool frosty tones. Luminous, glassy finish with subtle sparkle.",
       },
     ],
@@ -44,12 +44,12 @@ export const products: Product[] = [
     id: "dark-espresso",
     name: "Dark Espresso",
     tagline: "Deep moody brown",
-    price: 220,
+    price: 250,
     shades: [
       {
         name: "Dark Espresso",
         color: "#4A3728",
-        image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-R8QZS2GVMq6Lo3HnbvlhSR8fV37hyG.png",
+        image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/gianna%20bianchi%20_%20gianna%20allister%20_%20the%20maddest%20obsession%20_%20made%20series%20by%20danielle%20lori-0FbD8WKyycbVq0nZCC4png0upIyVO8.jpg",
         description: "A rich espresso brown that's moody and luxe. Perfect for an editorial, sophisticated moment.",
       },
     ],
@@ -64,7 +64,7 @@ export const products: Product[] = [
     id: "honeyed-nude",
     name: "Honeyed Nude",
     tagline: "Warm honey nude",
-    price: 220,
+    price: 250,
     shades: [
       {
         name: "Honeyed Nude",
@@ -84,12 +84,12 @@ export const products: Product[] = [
     id: "red-flag",
     name: "Red Flag",
     tagline: "Deep true red",
-    price: 220,
+    price: 250,
     shades: [
       {
         name: "Red Flag",
         color: "#C41E3A",
-        image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-tvIk5wFoYX5l2sWhuh4PQSlFXB378Y.png",
+        image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/red%20flag-wKwo7XPFuSKN8PQT5Al8FMxoBAIfyb.png",
         description: "A true red that demands attention. Classic, bold, and impossibly glossy.",
       },
     ],
@@ -104,12 +104,12 @@ export const products: Product[] = [
     id: "love-blush",
     name: "Love Blush",
     tagline: "Soft blush pink",
-    price: 220,
+    price: 250,
     shades: [
       {
         name: "Love Blush",
         color: "#F4A8C1",
-        image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-3Z5gBqd0KQ0auyNhZuqaCCheGT23VT.png",
+        image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/love%20blush-m3YQGceEgGHitwYwcPQ9VataMbmZYs.png",
         description: "A soft blush pink that's playful and feminine. Sweet, dewy, and totally crushable.",
       },
     ],
@@ -121,21 +121,61 @@ export const products: Product[] = [
     ],
   },
   {
-    id: "delulu",
-    name: "Delulu",
-    tagline: "Clear gloss with subtle sparkle",
-    price: 220,
+    id: "berry-babe",
+    name: "Berry Babe",
+    tagline: "Clear, light burgundy",
+    price: 250,
     shades: [
       {
-        name: "Delulu",
-        color: "#FFE8E8",
-        image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-0iE7c9TO5ujyO2eQotDPqRT8ftQbtJ.png",
-        description: "A clear gloss with subtle sparkle. Transparent shine that works over any lipstick color.",
+        name: "Berry Babe",
+        color: "#8B4657",
+        image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/download-crG1u8aMwuTuRo7KopoaFSafYQm9Hb.jpg",
+        description: "A sheer, light burgundy gloss with a cool berry tint—an easy, cozy shade made for winter.",
       },
     ],
     benefits: [
-      { icon: "sparkles", label: "Shimmer Finish" },
       { icon: "droplets", label: "Ultra-Hydrating" },
+      { icon: "sparkles", label: "Glossy Finish" },
+      { icon: "feather", label: "Weightless" },
+      { icon: "heart", label: "Non-Sticky" },
+    ],
+  },
+  {
+    id: "sugar-plum",
+    name: "Sugar Plum",
+    tagline: "Dark burgundy with gold shimmer",
+    price: 250,
+    shades: [
+      {
+        name: "Sugar Plum",
+        color: "#64132A",
+        image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/download%20%281%29-Ok7jlKk7gl4F8SUVhsoLa8KWmz0zVX.jpg",
+        description: "A deep burgundy gloss dressed with beautiful gold shimmer for a rich, festive glow.",
+      },
+    ],
+    benefits: [
+      { icon: "droplets", label: "Ultra-Hydrating" },
+      { icon: "sparkles", label: "Glossy Finish" },
+      { icon: "feather", label: "Weightless" },
+      { icon: "heart", label: "Non-Sticky" },
+    ],
+  },
+  {
+    id: "candy-apple",
+    name: "Candy Apple",
+    tagline: "Pink with delicate white shimmer",
+    price: 250,
+    shades: [
+      {
+        name: "Candy Apple",
+        color: "#D86A88",
+        image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/download%20%282%29-rOpWGEt72KN9k8dW8obbyC2og4x4MM.jpg",
+        description: "A juicy pink gloss sprinkled with delicate white shimmer for a soft, luminous finish.",
+      },
+    ],
+    benefits: [
+      { icon: "droplets", label: "Ultra-Hydrating" },
+      { icon: "sparkles", label: "Glossy Finish" },
       { icon: "feather", label: "Weightless" },
       { icon: "heart", label: "Non-Sticky" },
     ],

@@ -6,7 +6,9 @@ export default function AboutUs() {
     "Love Blush",
     "Honeyed Nude",
     "Dark Espresso",
-    "Delulu",
+    "Berry Babe",
+    "Sugar Plum",
+    "Candy Apple",
   ] as const;
 
   return (
@@ -28,7 +30,9 @@ export default function AboutUs() {
             <li>Love Blush</li>
             <li>Honeyed Nude</li>
             <li>Dark Espresso</li>
-            <li>Delulu</li>
+            <li>Berry Babe</li>
+            <li>Sugar Plum</li>
+            <li>Candy Apple</li>
           </ul>
         </div>
 

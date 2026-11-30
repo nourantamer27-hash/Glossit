@@ -46,7 +46,7 @@ export function BrandStory() {
                 <p className="text-sm text-muted-foreground mt-1">Glossy Wear</p>
               </div>
               <div>
-                <p className="font-serif text-3xl md:text-4xl font-bold text-primary">6</p>
+                <p className="font-serif text-3xl md:text-4xl font-bold text-primary">8</p>
                 <p className="text-sm text-muted-foreground mt-1">Shades (till now)</p>
               </div>
             </div>

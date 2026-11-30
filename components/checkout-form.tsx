@@ -7,7 +7,7 @@ import { ArrowLeft, Minus, Plus, X, Lock } from "lucide-react"
 import { useCart } from "@/lib/cart-context"
 
 export function CheckoutForm() {
-  const { items, removeItem, updateQuantity, totalPrice } = useCart()
+  const { items, removeItem, updateQuantity, totalPrice, bundleSavings } = useCart()
   const [submitted, setSubmitted] = useState(false)
   const { clearCart } = useCart()
   const [couponCode, setCouponCode] = useState("")
@@ -101,6 +101,7 @@ export function CheckoutForm() {
           zip,
           items,
           subtotal,
+          bundleSavings,
           discount,
           deliveryFee,
           finalTotal,
@@ -126,9 +127,9 @@ export function CheckoutForm() {
   }
 
   const subtotal = totalPrice
-  const discount = couponApplied ? (subtotal * DISCOUNT_PERCENT) / 100 : 0
+  const discount = couponApplied ? ((subtotal - bundleSavings) * DISCOUNT_PERCENT) / 100 : 0
   const deliveryFee = couponApplied ? 0 : DELIVERY_FEE
-  const finalTotal = subtotal - discount + deliveryFee
+  const finalTotal = subtotal - bundleSavings - discount + deliveryFee
 
   if (submitted) {
     return (
@@ -387,6 +388,12 @@ export function CheckoutForm() {
                   <p className="text-sm text-muted-foreground">Subtotal</p>
                   <p className="text-sm font-medium text-foreground">{subtotal} EGP</p>
                 </div>
+                {bundleSavings > 0 && (
+                  <div className="flex items-center justify-between text-primary">
+                    <p className="text-sm font-medium">Buy 2 bundle savings</p>
+                    <p className="text-sm font-medium">-{bundleSavings} EGP</p>
+                  </div>
+                )}
                 {discount > 0 && (
                   <div className="flex items-center justify-between text-green-600">
                     <p className="text-sm font-medium">Discount (5%)</p>

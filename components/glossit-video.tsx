@@ -3,12 +3,14 @@
 import { useEffect, useRef, useState } from "react"
 
 const shades = [
-  { name: "Frostbite", color: "#8B3A5C" },
+  { name: "Frostbite", color: "#F0E8F5" },
   { name: "Dark Espresso", color: "#4A3728" },
   { name: "Honeyed Nude", color: "#C9A88F" },
   { name: "Red Flag", color: "#C41E3A" },
-  { name: "Love Blush", color: "#F08080" },
-  { name: "Delulu", color: "#FFE4E1" },
+  { name: "Love Blush", color: "#F4A8C1" },
+  { name: "Berry Babe", color: "#8B4657" },
+  { name: "Sugar Plum", color: "#64132A" },
+  { name: "Candy Apple", color: "#D86A88" },
 ]
 
 export function GlossitVideo() {

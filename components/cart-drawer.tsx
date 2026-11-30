@@ -6,7 +6,7 @@ import { X, Minus, Plus, ShoppingBag } from "lucide-react"
 import { useCart } from "@/lib/cart-context"
 
 export function CartDrawer() {
-  const { items, removeItem, updateQuantity, totalPrice, isCartOpen, setIsCartOpen } = useCart()
+  const { items, removeItem, updateQuantity, totalPrice, bundleSavings, isCartOpen, setIsCartOpen } = useCart()
 
   if (!isCartOpen) return null
 
@@ -135,7 +135,17 @@ export function CartDrawer() {
           <div className="border-t border-border px-6 py-6 flex flex-col gap-4">
             <div className="flex items-center justify-between">
               <p className="text-sm text-muted-foreground">Subtotal</p>
-              <p className="text-lg font-serif font-bold text-foreground">{totalPrice} EGP</p>
+              <p className="text-sm font-medium text-foreground">{totalPrice} EGP</p>
+            </div>
+            {bundleSavings > 0 && (
+              <div className="flex items-center justify-between text-primary">
+                <p className="text-sm font-medium">Buy 2 bundle savings</p>
+                <p className="text-sm font-medium">-{bundleSavings} EGP</p>
+              </div>
+            )}
+            <div className="flex items-center justify-between">
+              <p className="text-sm font-semibold text-foreground">Total</p>
+              <p className="text-lg font-serif font-bold text-foreground">{totalPrice - bundleSavings} EGP</p>
             </div>
             <Link
               href="/checkout"
